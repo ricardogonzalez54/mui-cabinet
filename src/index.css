@@ -1,0 +1,13 @@
+/*
+ * En un proyecto MUI casi NO escribes CSS global.
+ * <CssBaseline /> (en main.tsx) aplica el reset de Material Design,
+ * y todo el estilado de componentes va por la prop `sx` o el theme.
+ *
+ * Lo único que dejamos aquí es asegurar que el root ocupe toda la altura.
+ */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
